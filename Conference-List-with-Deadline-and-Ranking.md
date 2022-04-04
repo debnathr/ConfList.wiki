@@ -25,5 +25,5 @@ Welcome to the ConfList wiki!
 | ACM Symposium of mobile and ad hoc computing (MOBIHOC)| Feb 24| A | pages (excluding references)| | | | 
 | International Conference on Real-Time and Embedded Computing Systems and Applications (RTCSA)| April 8| B | 10 pages (including references)| | | | 
 | ACM Conference on Embedded Networked Sensor Systems (SENSYS)| March 31 | A+ | 12 pages (excluding references)| | | | 
-
+| ACM International Conference on Emerging Networking Experiments and Technologies (CoNEXT)| June 21 | A | 12 pages (excluding references)| | | | 
 
